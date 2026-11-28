@@ -28,16 +28,16 @@ Questa pagina raccoglie il confronto esterno. Le conseguenze per SMLE, cioè il 
 
 | Area | Cosa manca | Chi lo fa | Dove sistemarlo | Priorità |
 |---|---|---|---|:-:|
-| Algebra lineare | Proiezioni ortogonali, Gram-Schmidt e QR, teorema spettrale, SVD | Padova, Warwick, LSE | Nessun intervento previsto | — |
-| Probabilità | Il caso multivariato sta nel modulo sui modelli del 2° anno; mancano le trasformazioni di vettori aleatori | Padova, Warwick, LSE | Nessun intervento previsto | — |
+| Algebra lineare | Proiezioni ortogonali, Gram-Schmidt e QR, teorema spettrale, SVD | Padova, Warwick, LSE | Algebra lineare (opzionale) | Media |
+| Probabilità | Il caso multivariato sta nel modulo sui modelli del 2° anno; mancano le trasformazioni di vettori aleatori | Padova, Warwick, LSE | Calcolo delle probabilità (opzionale) | Media |
 | Statistica computazionale | Simulazione, Monte Carlo, bootstrap, ottimizzazione numerica: in nessun corso obbligatorio | Padova, Bergamo, Bocconi, SGI | FML ([piano proposto](index.qmd#proposta)) | **Alta** |
 | Modelli | Logistica e Poisson solo al 3° anno | SGI, Bergamo, Padova, LSE | Modulo sui modelli del 2° anno ([piano proposto](index.qmd#proposta)) | **Alta** |
 | Inferenza causale | Esiti potenziali, confondimento, *propensity score*, differenze nelle differenze, A/B test, disegno degli esperimenti; oggi solo variabili strumentali in Econometria | Bocconi (1° e 3° anno), LSE, Padova, SGI, Bergamo | Econometria; *Strumenti di ML per l'analisi di mercato*; casi di studio in FML | **Alta** |
-| Algoritmi e strutture dati | Complessità, ricerca e ordinamento, *hash*, *heap*, alberi | Padova (corso da 6 CFU), Warwick, LSE, Bocconi | Nessun intervento previsto | — |
-| Dati reali | Pulizia dei dati, formati (JSON, XML, Parquet), API, *web scraping* | LSE, Bergamo, Bocconi | Gestione dati complessi (da definire) | Media |
+| Algoritmi e strutture dati | Complessità, ricerca e ordinamento, *hash*, *heap*, alberi | Padova (corso da 6 CFU), Warwick, LSE, Bocconi | Informatica (opzionale) | Media |
+| Dati reali | Pulizia dei dati, formati (JSON, XML, Parquet), API, *web scraping* | LSE, Bergamo, Bocconi | Laboratorio di informatica (opzionale) o Gestione dati complessi | Media |
 | Inferenza | Teoria asintotica della verosimiglianza: test di Wald e *score*, caso multiparametrico | Padova | Inferenza statistica, con meno test uniformemente più potenti | Media |
 | Indagini campionarie | Metodologia d'indagine, questionario, campionamento complesso | Padova (corso da 9 CFU) | In parte CLAMSES (percorso SPI) e Analisi di mercato | Media |
-| Riproducibilità | Git, Quarto, gestione dei pacchetti | Warwick | Progetto di FML; Laboratorio di informatica | Media |
+| Riproducibilità | Git, Quarto, gestione dei pacchetti | Warwick | Statistica computazionale (opzionale); progetto di FML | Media |
 | Etica e regole dei dati | Privacy, diritto dell'IA | Bergamo, Bocconi, LSE | Fondamenti di IA e DL o seminari | Media |
 | Inferenza bayesiana | *Prior*, *posterior*, intervalli di credibilità | Warwick e Bocconi (2° anno) | Cenni in Inferenza statistica | Bassa |
 

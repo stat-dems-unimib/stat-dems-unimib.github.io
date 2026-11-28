@@ -24,6 +24,7 @@ Questa pagina riguarda l'organizzazione interna di SMLE. Il confronto con altri 
 - **La proposta, in due mosse.**
   1. **FML** (2° anno) diventa un corso di statistica computazionale per tutti, centrato sulla simulazione: generazione di variabili casuali, metodi Monte Carlo, studi di simulazione, bootstrap, ottimizzazione numerica, insegnati per casi di studio.
   2. **Modelli e GLM** seguono il modello Padova: logistica e Poisson al 2° anno, GLM più avanzati al 3°.
+- **Modifiche opzionali**, solo ritocchi ai *syllabus*: fondamentali (algebra lineare, probabilità, informatica) e una parte di riproducibilità in Statistica computazionale.
 - **Il costo**: modifiche da concordare in alcuni insegnamenti e una sovrapposizione accettata con CLAMSES su Monte Carlo e bootstrap.
 
 ## Il piano attuale
@@ -72,6 +73,7 @@ Nel prospetto della programmazione *Gestione dati complessi* non è evidenziato 
 | **Statistica computazionale assente dal tronco comune.** Simulazione, bootstrap e ottimizzazione numerica non sono in nessun corso obbligatorio; i Monte Carlo si fanno in modo informale e sono stati spostati da un corso all'altro | Tutto il piano |
 | **Contenitori sbagliati.** *Statistica computazionale* tratta di misture; *Fondamenti di Statistical Learning* contiene modello lineare e analisi esplorativa; il modulo sui modelli dedica tempo all'introduzione a R | 2° e 3° anno |
 | **Inferenza causale assente**, salvo le variabili strumentali in Econometria: un vuoto per un corso con "Economia" nel nome | Econometria (2°), *Strumenti di ML* (3°) |
+| **Fondamentali più leggeri** dei corsi di riferimento (Padova, Warwick, LSE): algebra lineare senza proiezioni e teorema spettrale, probabilità multivariata fuori dal corso di probabilità, poca algoritmica | Algebra lineare, Calcolo delle probabilità, Informatica (1°) |
 | **Corsi nuovi del 3° anno da progettare**: Gestione dati complessi, Fondamenti di IA e DL (rischio di sovrapposizione con CLAMSES), i due *Strumenti di ML* | 3° anno |
 
 : {.striped .hover .sm}
@@ -130,6 +132,20 @@ Insegnamento per insegnamento. CFU, SSD e collocazione non cambiano: si intervie
 - **Sovrapposizione con CLAMSES**: generazione di variabili casuali, Monte Carlo, riduzione della varianza e bootstrap sono anche nel modulo computazionale di *Prob. e stat. computazionale M*. È una sovrapposizione accettata: per i laureati SMLE quel modulo diventa un approfondimento.
 
 **Nomi.** Restano imperfetti: FML è un corso di simulazione, *Fondamenti di Statistical Learning* contiene modello lineare e analisi esplorativa, *Statistica computazionale* è sulle misture. È il male minore: cambiarli richiede di modificare il regolamento.
+
+### Modifiche opzionali
+
+Ritocchi ai *syllabus*, senza cambiare CFU né insegnamenti, da proporre ai titolari se c'è disponibilità.
+
+| Anno | Insegnamento | Ritocco |
+|:-:|---|---|
+| 1 | Algebra lineare | **+** proiezioni ortogonali, Gram-Schmidt e QR, teorema spettrale; **−** numeri complessi e teorema fondamentale dell'algebra |
+| 1 | Calcolo delle probabilità | **+** vettori aleatori, distribuzioni condizionate, trasformazioni (jacobiano), normale multivariata, che il modulo sui modelli potrebbe allora solo richiamare |
+| 1 | Informatica | **+** complessità, ricerca e ordinamento, dizionari e *hash* |
+| 1 | Laboratorio di informatica | **+** dati reali: formati (CSV, JSON), pulizia, unione di tabelle |
+| 3 · DS | Statistica computazionale | **+** una parte di riproducibilità: Git e GitHub, progetti R organizzati, Quarto, gestione dei pacchetti (renv) |
+
+: {.striped .hover .sm}
 
 ## Raccordo con CLAMSES
 
