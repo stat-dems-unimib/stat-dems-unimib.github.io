@@ -24,7 +24,7 @@ Questa pagina riguarda l'organizzazione interna di SMLE. Il confronto con altri 
 - **La proposta, in due mosse.**
   1. **FML** (2° anno) diventa un corso di statistica computazionale per tutti, centrato sulla simulazione: generazione di variabili casuali, metodi Monte Carlo, studi di simulazione, bootstrap, ottimizzazione numerica, insegnati per casi di studio.
   2. **Modelli e GLM** seguono il modello Padova: logistica e Poisson al 2° anno, GLM più avanzati al 3°.
-- **Modifiche opzionali**, solo ritocchi ai *syllabus*: fondamentali (algebra lineare, probabilità, informatica) e una parte di riproducibilità in Statistica computazionale.
+- **Modifiche opzionali**, solo ritocchi ai *syllabus*: fondamentali (algebra lineare, probabilità, informatica), inferenza più centrata sulla verosimiglianza, una parte di riproducibilità in Statistica computazionale.
 - **Il costo**: modifiche da concordare in alcuni insegnamenti e una sovrapposizione accettata con CLAMSES su Monte Carlo e bootstrap.
 
 ## Il piano attuale
@@ -72,7 +72,7 @@ Nel prospetto della programmazione *Gestione dati complessi* non è evidenziato 
 | **Logistica e Poisson solo al 3° anno**, dentro *Modelli statistici avanzati*, che deve quindi partire dalle basi | *Modelli statistici avanzati* (3°) |
 | **Statistica computazionale assente dal tronco comune.** Simulazione, bootstrap e ottimizzazione numerica non sono in nessun corso obbligatorio; i Monte Carlo si fanno in modo informale e sono stati spostati da un corso all'altro | Tutto il piano |
 | **Contenitori sbagliati.** *Statistica computazionale* tratta di misture; *Fondamenti di Statistical Learning* contiene modello lineare e analisi esplorativa; il modulo sui modelli dedica tempo all'introduzione a R | 2° e 3° anno |
-| **Inferenza causale assente**, salvo le variabili strumentali in Econometria: un vuoto per un corso con "Economia" nel nome | Econometria (2°), *Strumenti di ML* (3°) |
+| **Inferenza causale assente**, salvo le variabili strumentali in Econometria: un vuoto per un corso con "Economia" nel nome | *Strumenti di ML per l'analisi di mercato* (3°) |
 | **Fondamentali più leggeri** dei corsi di riferimento (Padova, Warwick, LSE): algebra lineare senza proiezioni e teorema spettrale, probabilità multivariata fuori dal corso di probabilità, poca algoritmica | Algebra lineare, Calcolo delle probabilità, Informatica (1°) |
 | **Corsi nuovi del 3° anno da progettare**: Gestione dati complessi, Fondamenti di IA e DL (rischio di sovrapposizione con CLAMSES), i due *Strumenti di ML* | 3° anno |
 
@@ -93,11 +93,11 @@ Insegnamento per insegnamento. CFU, SSD e collocazione non cambiano: si intervie
 | 1 | Laboratorio di informatica | 3 | R di base (mutuato da SGI) | Corso di R autonomo dal 2027/28: programmazione e descrittiva in R, oggi nel modulo sui modelli |
 | 1 | Microeconomia; Statistica economica I; lingua | 6 + 6 + 3 | | = |
 | 2 | Analisi matematica II | 6 | Più variabili, Lagrange, integrali multipli | = |
-| 2 | Inferenza statistica | 12 | Stima, test, Neyman-Pearson, campionamento | Più verosimiglianza (test di Wald e *score*, caso multiparametrico), meno test uniformemente più potenti; cenni di inferenza bayesiana |
+| 2 | Inferenza statistica | 12 | Stima, test, Neyman-Pearson, campionamento | = (vedi le modifiche opzionali) |
 | 2 | *Modelli per l'apprendimento statistico* | 9 | Introduzione a R, probabilità multivariata, modello lineare | **Modello Padova**: modello lineare con i complementi oggi in *Modelli statistici avanzati* (errata specificazione, *sandwich*, minimi quadrati pesati, Box-Cox) e **3 CFU su logistica e Poisson**; escono l'introduzione a R (al laboratorio) e i Monte Carlo (a FML) |
 | 2 | *Analisi esplorativa* | 6 | PCA, *cluster*, analisi fattoriale | = |
 | 2 | Basi di dati | 6 | SQL, progettazione | = |
-| 2 | Macroeconomia ed Econometria | 6 + 6 | Econometria: OLS, GLS, variabili strumentali | **+** esiti potenziali, differenze nelle differenze |
+| 2 | Macroeconomia ed Econometria | 6 + 6 | Econometria: OLS, GLS, variabili strumentali | = |
 | 2 | Statistica economica II | 6 | | = |
 | 2 | **Fondamenti di Machine Learning** | 6 | Nuovo | **Statistica computazionale per tutti**, centrata sulla simulazione e insegnata per casi di studio: vedi il programma qui sotto |
 | 3 | Serie storiche economiche | 9 | ARIMA, Box-Jenkins, previsione | = ; valutazione delle previsioni fuori campione |
@@ -142,6 +142,7 @@ Ritocchi ai *syllabus*, senza cambiare CFU né insegnamenti, da proporre ai tito
 | 1 | Algebra lineare | **+** proiezioni ortogonali, Gram-Schmidt e QR, teorema spettrale; **−** numeri complessi e teorema fondamentale dell'algebra |
 | 1 | Calcolo delle probabilità | **+** vettori aleatori, distribuzioni condizionate, trasformazioni (jacobiano), normale multivariata, che il modulo sui modelli potrebbe allora solo richiamare |
 | 1 | Informatica | **+** complessità, ricerca e ordinamento, dizionari e *hash* |
+| 2 | Inferenza statistica | Più verosimiglianza (informazione osservata e attesa, test di Wald e *score*, caso multiparametrico), meno test uniformemente più potenti; cenni di inferenza bayesiana |
 | 1 | Laboratorio di informatica | **+** dati reali: formati (CSV, JSON), pulizia, unione di tabelle |
 | 3 · DS | Statistica computazionale | **+** una parte di riproducibilità: Git e GitHub, progetti R organizzati, Quarto, gestione dei pacchetti (renv) |
 
@@ -183,7 +184,7 @@ I percorsi sono tre: STAT (Statistica e data science), SPI (Statistica per le im
 
 - **Cicli di FML**: il prospetto della programmazione non li indica.
 - **Coordinamento**: il *syllabus* di FML va scritto con i titolari del modulo sui modelli (che oggi fa i Monte Carlo in modo informale), di *Modelli statistici avanzati* e di Data mining, e con CLAMSES (*Prob. e stat. computazionale M*, *Data Mining M*, *Machine Learning M*).
-- **Inferenza causale**: tra Econometria e *Strumenti di ML per l'analisi di mercato*, chi la insegna?
+- **Inferenza causale**: se non in *Strumenti di ML per l'analisi di mercato*, dove?
 - **R e Python**: Informatica e *Machine Learning M* usano Python, i corsi di statistica R. FML può fare da ponte.
 
 ::: {.callout-note collapse="true" title="Alternative considerate"}

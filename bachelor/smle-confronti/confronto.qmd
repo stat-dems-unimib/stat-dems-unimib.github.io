@@ -32,10 +32,10 @@ Questa pagina raccoglie il confronto esterno. Le conseguenze per SMLE, cioè il 
 | Probabilità | Il caso multivariato sta nel modulo sui modelli del 2° anno; mancano le trasformazioni di vettori aleatori | Padova, Warwick, LSE | Calcolo delle probabilità (opzionale) | Media |
 | Statistica computazionale | Simulazione, Monte Carlo, bootstrap, ottimizzazione numerica: in nessun corso obbligatorio | Padova, Bergamo, Bocconi, SGI | FML ([piano proposto](index.qmd#proposta)) | **Alta** |
 | Modelli | Logistica e Poisson solo al 3° anno | SGI, Bergamo, Padova, LSE | Modulo sui modelli del 2° anno ([piano proposto](index.qmd#proposta)) | **Alta** |
-| Inferenza causale | Esiti potenziali, confondimento, *propensity score*, differenze nelle differenze, A/B test, disegno degli esperimenti; oggi solo variabili strumentali in Econometria | Bocconi (1° e 3° anno), LSE, Padova, SGI, Bergamo | Econometria; *Strumenti di ML per l'analisi di mercato*; casi di studio in FML | **Alta** |
+| Inferenza causale | Esiti potenziali, confondimento, *propensity score*, differenze nelle differenze, A/B test, disegno degli esperimenti; oggi solo variabili strumentali in Econometria | Bocconi (1° e 3° anno), LSE, Padova, SGI, Bergamo | *Strumenti di ML per l'analisi di mercato*; casi di studio in FML | **Alta** |
 | Algoritmi e strutture dati | Complessità, ricerca e ordinamento, *hash*, *heap*, alberi | Padova (corso da 6 CFU), Warwick, LSE, Bocconi | Informatica (opzionale) | Media |
 | Dati reali | Pulizia dei dati, formati (JSON, XML, Parquet), API, *web scraping* | LSE, Bergamo, Bocconi | Laboratorio di informatica (opzionale) o Gestione dati complessi | Media |
-| Inferenza | Teoria asintotica della verosimiglianza: test di Wald e *score*, caso multiparametrico | Padova | Inferenza statistica, con meno test uniformemente più potenti | Media |
+| Inferenza | Teoria asintotica della verosimiglianza: test di Wald e *score*, caso multiparametrico | Padova | Inferenza statistica (opzionale) | Media |
 | Indagini campionarie | Metodologia d'indagine, questionario, campionamento complesso | Padova (corso da 9 CFU) | In parte CLAMSES (percorso SPI) e Analisi di mercato | Media |
 | Riproducibilità | Git, Quarto, gestione dei pacchetti | Warwick | Statistica computazionale (opzionale); progetto di FML | Media |
 | Etica e regole dei dati | Privacy, diritto dell'IA | Bergamo, Bocconi, LSE | Fondamenti di IA e DL o seminari | Media |
