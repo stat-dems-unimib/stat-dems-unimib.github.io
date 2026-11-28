@@ -24,7 +24,7 @@ Questa pagina riguarda l'organizzazione interna di SMLE. Il confronto con altri 
 - **La proposta, in due mosse.**
   1. **FML** (2° anno) diventa un corso di statistica computazionale per tutti, centrato sulla simulazione: generazione di variabili casuali, metodi Monte Carlo, studi di simulazione, bootstrap, ottimizzazione numerica, insegnati per casi di studio.
   2. **Modelli e GLM** seguono il modello Padova: logistica e Poisson al 2° anno, GLM più avanzati al 3°.
-- **Modifiche opzionali**, solo ritocchi ai *syllabus*: fondamentali (algebra lineare, probabilità, informatica), inferenza più centrata sulla verosimiglianza, una parte di riproducibilità in Statistica computazionale.
+- **Modifiche opzionali**: ritocchi ai *syllabus* (fondamentali, inferenza più centrata sulla verosimiglianza, riproducibilità in Statistica computazionale) e nuovi nomi per gli insegnamenti il cui titolo non corrisponde al contenuto.
 - **Il costo**: modifiche da concordare in alcuni insegnamenti e una sovrapposizione accettata con CLAMSES su Monte Carlo e bootstrap.
 
 ## Il piano attuale
@@ -131,7 +131,7 @@ Insegnamento per insegnamento. CFU, SSD e collocazione non cambiano: si intervie
 - **Non fa**: convalida incrociata, distorsione e varianza, classificatori e alberi (Data mining); penalizzazione e GAM (*Data Mining M*); reti (Fondamenti di IA e DL); misture (Statistica computazionale); teoria dei GLM (*Modelli statistici avanzati*).
 - **Sovrapposizione con CLAMSES**: generazione di variabili casuali, Monte Carlo, riduzione della varianza e bootstrap sono anche nel modulo computazionale di *Prob. e stat. computazionale M*. È una sovrapposizione accettata: per i laureati SMLE quel modulo diventa un approfondimento.
 
-**Nomi.** Restano imperfetti: FML è un corso di simulazione, *Fondamenti di Statistical Learning* contiene modello lineare e analisi esplorativa, *Statistica computazionale* è sulle misture. È il male minore: cambiarli richiede di modificare il regolamento.
+**Nomi.** Con questi contenuti diversi nomi non corrispondono più a ciò che il corso insegna: vedi la [proposta di nuovi nomi](#nomi), opzionale.
 
 ### Modifiche opzionali
 
@@ -147,6 +147,24 @@ Ritocchi ai *syllabus*, senza cambiare CFU né insegnamenti, da proporre ai tito
 | 3 · DS | Statistica computazionale | **+** una parte di riproducibilità: Git e GitHub, progetti R organizzati, Quarto, gestione dei pacchetti (renv) |
 
 : {.striped .hover .sm}
+
+### Nuovi nomi (opzionale) {#nomi}
+
+Cambiare i titoli richiede una modifica del regolamento didattico (non dell'ordinamento: SSD e CFU restano gli stessi) e varrebbe dalla prima coorte utile.
+
+| Oggi | Contenuto (con la proposta) | Nome proposto |
+|---|---|---|
+| Fondamenti di Statistical Learning (15 CFU) | Modello lineare e GLM di base; analisi multivariata esplorativa | **Modelli statistici e analisi multivariata** |
+| ↳ *Modelli per l'apprendimento statistico* (9) | Modello lineare, logistica e Poisson | **Modelli di regressione** |
+| ↳ *Analisi esplorativa* (6) | PCA, *cluster*, analisi fattoriale | **Analisi multivariata** |
+| Fondamenti di Machine Learning (6) | Simulazione, Monte Carlo, bootstrap, ottimizzazione | **Statistica computazionale** (oppure *Metodi computazionali per il machine learning*, se si vuole conservare "machine learning" nel tronco comune) |
+| Statistica computazionale (6, DS) | Modelli mistura, *clustering* e classificazione basati su modelli | **Modelli mistura e *clustering*** |
+| *Modelli statistici avanzati* (6) | GLM e loro estensioni | **Modelli lineari generalizzati** |
+| Modelli statistici e serie storiche (15) | Contenitore dei due moduli del 3° anno | invariato |
+
+: {.striped .hover .sm}
+
+Il nome più delicato è quello di FML: è l'unico insegnamento del tronco comune con "machine learning" nel titolo, e il corso di laurea si chiama così. Il nome alternativo tiene conto di questo.
 
 ## Raccordo con CLAMSES
 
