@@ -204,12 +204,11 @@ ul.task-list li input[type="checkbox"] {
 <section id="in-breve" class="level2">
 <h2 class="anchored" data-anchor-id="in-breve">In breve</h2>
 <ul>
-<li><strong>Il problema.</strong> SMLE ha molti esami di statistica che si ripetono e fondamentali (probabilità, algebra, informatica) più deboli dei corsi di riferimento. Diversi contenuti giusti stanno in contenitori sbagliati: la probabilità multivariata nel modulo sui modelli, la logistica al 3° anno, le misture in Statistica computazionale, i Monte Carlo in nessun <em>syllabus</em>. Quattro insegnamenti del 3° anno e <em>Fondamenti di Machine Learning</em> (FML) sono nuovi e senza programma.</li>
-<li><strong>La proposta, in tre mosse.</strong>
+<li><strong>Il problema.</strong> SMLE ha molti esami di statistica che si ripetono, e diversi contenuti giusti stanno in contenitori sbagliati: la logistica al 3° anno, le misture in Statistica computazionale, i Monte Carlo in nessun <em>syllabus</em>. Quattro insegnamenti del 3° anno e <em>Fondamenti di Machine Learning</em> (FML) sono nuovi e senza programma.</li>
+<li><strong>La proposta, in due mosse.</strong>
 <ol type="1">
 <li><strong>FML</strong> (2° anno) diventa un corso di statistica computazionale per tutti, centrato sulla simulazione: generazione di variabili casuali, metodi Monte Carlo, studi di simulazione, bootstrap, ottimizzazione numerica, insegnati per casi di studio.</li>
 <li><strong>Modelli e GLM</strong> seguono il modello Padova: logistica e Poisson al 2° anno, GLM più avanzati al 3°.</li>
-<li><strong>Fondamentali</strong>: un’unica probabilità con il caso multivariato, algebra lineare con proiezioni e teorema spettrale, algoritmi in informatica, un laboratorio di R autonomo.</li>
 </ol></li>
 <li><strong>Il costo</strong>: modifiche da concordare in alcuni insegnamenti e una sovrapposizione accettata con CLAMSES su Monte Carlo e bootstrap.</li>
 </ul>
@@ -458,24 +457,16 @@ ul.task-list li input[type="checkbox"] {
 <td>FML (2°)</td>
 </tr>
 <tr class="even">
-<td><strong>Probabilità spezzata.</strong> Il caso multivariato (vettori aleatori, distribuzioni condizionate, normale multivariata) sta nel modulo sui modelli; mancano le trasformazioni di vettori aleatori</td>
-<td>Calcolo delle probabilità (1°), modulo sui modelli (2°)</td>
-</tr>
-<tr class="odd">
 <td><strong>Logistica e Poisson solo al 3° anno</strong>, dentro <em>Modelli statistici avanzati</em>, che deve quindi partire dalle basi</td>
 <td><em>Modelli statistici avanzati</em> (3°)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><strong>Statistica computazionale assente dal tronco comune.</strong> Simulazione, bootstrap e ottimizzazione numerica non sono in nessun corso obbligatorio; i Monte Carlo si fanno in modo informale e sono stati spostati da un corso all’altro</td>
 <td>Tutto il piano</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><strong>Contenitori sbagliati.</strong> <em>Statistica computazionale</em> tratta di misture; <em>Fondamenti di Statistical Learning</em> contiene modello lineare e analisi esplorativa; il modulo sui modelli dedica tempo all’introduzione a R</td>
 <td>2° e 3° anno</td>
-</tr>
-<tr class="even">
-<td><strong>Algebra lineare e informatica leggere.</strong> Mancano proiezioni, QR, teorema spettrale; complessità, ordinamento, <em>hash</em></td>
-<td>Algebra lineare (1°), Informatica (1°)</td>
 </tr>
 <tr class="odd">
 <td><strong>Inferenza causale assente</strong>, salvo le variabili strumentali in Econometria: un vuoto per un corso con “Economia” nel nome</td>
@@ -514,8 +505,8 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">1</td>
 <td>Algebra lineare</td>
 <td style="text-align: center;">6</td>
-<td>Sistemi, spazi vettoriali, applicazioni lineari, autovalori, forme quadratiche, numeri complessi</td>
-<td><strong>+</strong> proiezioni ortogonali, Gram-Schmidt e QR, teorema spettrale; <strong>−</strong> numeri complessi e teorema fondamentale dell’algebra</td>
+<td>Sistemi, spazi vettoriali, applicazioni lineari, autovalori, forme quadratiche</td>
+<td>=</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">1</td>
@@ -535,15 +526,15 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">1</td>
 <td>Calcolo delle probabilità</td>
 <td style="text-align: center;">9</td>
-<td>Caso univariato, convergenze, LGN, TLC</td>
-<td><strong>+</strong> vettori aleatori, distribuzioni condizionate, trasformazioni (jacobiano), normale multivariata</td>
+<td>Probabilità, variabili casuali, convergenze, LGN, TLC</td>
+<td>=</td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">1</td>
 <td>Informatica</td>
 <td style="text-align: center;">6</td>
 <td>Python, NumPy, pandas, oggetti</td>
-<td><strong>+</strong> complessità, ricerca e ordinamento, dizionari e <em>hash</em></td>
+<td>=</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">1</td>
@@ -557,7 +548,7 @@ ul.task-list li input[type="checkbox"] {
 <td>Laboratorio di informatica</td>
 <td style="text-align: center;">3</td>
 <td>R di base (mutuato da SGI)</td>
-<td>Corso di R autonomo dal 2027/28: programmazione, descrittiva in R, numeri casuali, dati reali (formati, pulizia)</td>
+<td>Corso di R autonomo dal 2027/28: programmazione e descrittiva in R, oggi nel modulo sui modelli</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">1</td>
@@ -585,7 +576,7 @@ ul.task-list li input[type="checkbox"] {
 <td><em>Modelli per l’apprendimento statistico</em></td>
 <td style="text-align: center;">9</td>
 <td>Introduzione a R, probabilità multivariata, modello lineare</td>
-<td><strong>Modello Padova</strong>: modello lineare con i complementi oggi in <em>Modelli statistici avanzati</em> (errata specificazione, <em>sandwich</em>, minimi quadrati pesati, Box-Cox) e <strong>3 CFU su logistica e Poisson</strong>; escono R, probabilità multivariata e Monte Carlo</td>
+<td><strong>Modello Padova</strong>: modello lineare con i complementi oggi in <em>Modelli statistici avanzati</em> (errata specificazione, <em>sandwich</em>, minimi quadrati pesati, Box-Cox) e <strong>3 CFU su logistica e Poisson</strong>; escono l’introduzione a R (al laboratorio) e i Monte Carlo (a FML)</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">2</td>

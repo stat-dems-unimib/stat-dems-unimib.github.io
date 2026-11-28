@@ -20,11 +20,10 @@ Questa pagina riguarda l'organizzazione interna di SMLE. Il confronto con altri 
 
 ## In breve
 
-- **Il problema.** SMLE ha molti esami di statistica che si ripetono e fondamentali (probabilità, algebra, informatica) più deboli dei corsi di riferimento. Diversi contenuti giusti stanno in contenitori sbagliati: la probabilità multivariata nel modulo sui modelli, la logistica al 3° anno, le misture in Statistica computazionale, i Monte Carlo in nessun *syllabus*. Quattro insegnamenti del 3° anno e *Fondamenti di Machine Learning* (FML) sono nuovi e senza programma.
-- **La proposta, in tre mosse.**
+- **Il problema.** SMLE ha molti esami di statistica che si ripetono, e diversi contenuti giusti stanno in contenitori sbagliati: la logistica al 3° anno, le misture in Statistica computazionale, i Monte Carlo in nessun *syllabus*. Quattro insegnamenti del 3° anno e *Fondamenti di Machine Learning* (FML) sono nuovi e senza programma.
+- **La proposta, in due mosse.**
   1. **FML** (2° anno) diventa un corso di statistica computazionale per tutti, centrato sulla simulazione: generazione di variabili casuali, metodi Monte Carlo, studi di simulazione, bootstrap, ottimizzazione numerica, insegnati per casi di studio.
   2. **Modelli e GLM** seguono il modello Padova: logistica e Poisson al 2° anno, GLM più avanzati al 3°.
-  3. **Fondamentali**: un'unica probabilità con il caso multivariato, algebra lineare con proiezioni e teorema spettrale, algoritmi in informatica, un laboratorio di R autonomo.
 - **Il costo**: modifiche da concordare in alcuni insegnamenti e una sovrapposizione accettata con CLAMSES su Monte Carlo e bootstrap.
 
 ## Il piano attuale
@@ -69,11 +68,9 @@ Nel prospetto della programmazione *Gestione dati complessi* non è evidenziato 
 | Problema | Dove |
 |---|---|
 | **FML senza un ruolo chiaro.** Un ML introduttivo duplicherebbe Data mining (3°) e tre corsi di CLAMSES; inoltre arriverebbe prima della logistica | FML (2°) |
-| **Probabilità spezzata.** Il caso multivariato (vettori aleatori, distribuzioni condizionate, normale multivariata) sta nel modulo sui modelli; mancano le trasformazioni di vettori aleatori | Calcolo delle probabilità (1°), modulo sui modelli (2°) |
 | **Logistica e Poisson solo al 3° anno**, dentro *Modelli statistici avanzati*, che deve quindi partire dalle basi | *Modelli statistici avanzati* (3°) |
 | **Statistica computazionale assente dal tronco comune.** Simulazione, bootstrap e ottimizzazione numerica non sono in nessun corso obbligatorio; i Monte Carlo si fanno in modo informale e sono stati spostati da un corso all'altro | Tutto il piano |
 | **Contenitori sbagliati.** *Statistica computazionale* tratta di misture; *Fondamenti di Statistical Learning* contiene modello lineare e analisi esplorativa; il modulo sui modelli dedica tempo all'introduzione a R | 2° e 3° anno |
-| **Algebra lineare e informatica leggere.** Mancano proiezioni, QR, teorema spettrale; complessità, ordinamento, *hash* | Algebra lineare (1°), Informatica (1°) |
 | **Inferenza causale assente**, salvo le variabili strumentali in Econometria: un vuoto per un corso con "Economia" nel nome | Econometria (2°), *Strumenti di ML* (3°) |
 | **Corsi nuovi del 3° anno da progettare**: Gestione dati complessi, Fondamenti di IA e DL (rischio di sovrapposizione con CLAMSES), i due *Strumenti di ML* | 3° anno |
 
@@ -85,17 +82,17 @@ Insegnamento per insegnamento. CFU, SSD e collocazione non cambiano: si intervie
 
 | Anno | Insegnamento | CFU | Oggi | Proposta |
 |:-:|---|:-:|---|---|
-| 1 | Algebra lineare | 6 | Sistemi, spazi vettoriali, applicazioni lineari, autovalori, forme quadratiche, numeri complessi | **+** proiezioni ortogonali, Gram-Schmidt e QR, teorema spettrale; **−** numeri complessi e teorema fondamentale dell'algebra |
+| 1 | Algebra lineare | 6 | Sistemi, spazi vettoriali, applicazioni lineari, autovalori, forme quadratiche | = |
 | 1 | Analisi matematica I | 9 | Una variabile | = |
 | 1 | Statistica e Data Visualization | 6 | Descrittiva uni- e bivariata | = |
-| 1 | Calcolo delle probabilità | 9 | Caso univariato, convergenze, LGN, TLC | **+** vettori aleatori, distribuzioni condizionate, trasformazioni (jacobiano), normale multivariata |
-| 1 | Informatica | 6 | Python, NumPy, pandas, oggetti | **+** complessità, ricerca e ordinamento, dizionari e *hash* |
+| 1 | Calcolo delle probabilità | 9 | Probabilità, variabili casuali, convergenze, LGN, TLC | = |
+| 1 | Informatica | 6 | Python, NumPy, pandas, oggetti | = |
 | 1 | Algoritmi e ottimizzazione | 6 | Programmazione lineare e intera, grafi, metodi del gradiente | = ; teoria generale del gradiente qui, applicazioni statistiche in FML |
-| 1 | Laboratorio di informatica | 3 | R di base (mutuato da SGI) | Corso di R autonomo dal 2027/28: programmazione, descrittiva in R, numeri casuali, dati reali (formati, pulizia) |
+| 1 | Laboratorio di informatica | 3 | R di base (mutuato da SGI) | Corso di R autonomo dal 2027/28: programmazione e descrittiva in R, oggi nel modulo sui modelli |
 | 1 | Microeconomia; Statistica economica I; lingua | 6 + 6 + 3 | | = |
 | 2 | Analisi matematica II | 6 | Più variabili, Lagrange, integrali multipli | = |
 | 2 | Inferenza statistica | 12 | Stima, test, Neyman-Pearson, campionamento | Più verosimiglianza (test di Wald e *score*, caso multiparametrico), meno test uniformemente più potenti; cenni di inferenza bayesiana |
-| 2 | *Modelli per l'apprendimento statistico* | 9 | Introduzione a R, probabilità multivariata, modello lineare | **Modello Padova**: modello lineare con i complementi oggi in *Modelli statistici avanzati* (errata specificazione, *sandwich*, minimi quadrati pesati, Box-Cox) e **3 CFU su logistica e Poisson**; escono R, probabilità multivariata e Monte Carlo |
+| 2 | *Modelli per l'apprendimento statistico* | 9 | Introduzione a R, probabilità multivariata, modello lineare | **Modello Padova**: modello lineare con i complementi oggi in *Modelli statistici avanzati* (errata specificazione, *sandwich*, minimi quadrati pesati, Box-Cox) e **3 CFU su logistica e Poisson**; escono l'introduzione a R (al laboratorio) e i Monte Carlo (a FML) |
 | 2 | *Analisi esplorativa* | 6 | PCA, *cluster*, analisi fattoriale | = |
 | 2 | Basi di dati | 6 | SQL, progettazione | = |
 | 2 | Macroeconomia ed Econometria | 6 + 6 | Econometria: OLS, GLS, variabili strumentali | **+** esiti potenziali, differenze nelle differenze |
