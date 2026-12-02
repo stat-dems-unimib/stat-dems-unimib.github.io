@@ -28,16 +28,15 @@ Questa pagina raccoglie il confronto esterno. Le conseguenze per SMLE, cioè il 
 
 | Area | Cosa manca | Chi lo fa | Dove sistemarlo | Priorità |
 |---|---|---|---|:-:|
-| Algebra lineare | Proiezioni ortogonali, Gram-Schmidt e QR, teorema spettrale, SVD | Padova, Warwick, LSE | Algebra lineare (opzionale) | Media |
-| Probabilità | Il caso multivariato sta nel modulo sui modelli del 2° anno; mancano le trasformazioni di vettori aleatori | Padova, Warwick, LSE | Calcolo delle probabilità (opzionale) | Media |
+| Algebra lineare | Un programma stabile; proiezioni ortogonali, Gram-Schmidt e QR, teorema spettrale, SVD | Padova, Warwick, LSE | Algebra lineare (opzionale): nucleo concordato con i matematici | Media |
+| Probabilità | Il corso si ferma al caso bidimensionale: vettori aleatori generali e normale multivariata stanno nel modulo sui modelli del 2° anno; trasformazioni solo univariate, senza jacobiano | Padova, Warwick, LSE | Calcolo delle probabilità (opzionale) | Media |
 | Statistica computazionale | Simulazione, Monte Carlo, bootstrap, ottimizzazione numerica: in nessun corso obbligatorio | Padova, Bergamo, Bocconi, SGI | FML ([piano proposto](index.qmd#proposta)) | **Alta** |
-| Modelli | Logistica e Poisson solo al 3° anno | SGI, Bergamo, Padova, LSE | Modulo sui modelli del 2° anno ([piano proposto](index.qmd#proposta)) | **Alta** |
-| Inferenza causale | Esiti potenziali, confondimento, *propensity score*, differenze nelle differenze, A/B test, disegno degli esperimenti; oggi solo variabili strumentali in Econometria | Bocconi (1° e 3° anno), LSE, Padova, SGI, Bergamo | *Strumenti di ML per l'analisi di mercato*; casi di studio in FML | **Alta** |
+| Inferenza causale | Esiti potenziali, confondimento, *propensity score*, differenze nelle differenze, A/B test, disegno degli esperimenti; oggi solo variabili strumentali in Econometria | Bocconi (1° e 3° anno), LSE, Padova, SGI, Bergamo | *Strumenti di ML per l'analisi di mercato* (solo percorso Mercato); esperimenti randomizzati e test di randomizzazione in FML | **Alta** |
 | Algoritmi e strutture dati | Complessità, ricerca e ordinamento, *hash*, *heap*, alberi | Padova (corso da 6 CFU), Warwick, LSE, Bocconi | Informatica (opzionale) | Media |
 | Dati reali | Pulizia dei dati, formati (JSON, XML, Parquet), API, *web scraping* | LSE, Bergamo, Bocconi | Laboratorio di informatica (opzionale) o Gestione dati complessi | Media |
 | Inferenza | Teoria asintotica della verosimiglianza: test di Wald e *score*, caso multiparametrico | Padova | Inferenza statistica (opzionale) | Media |
 | Indagini campionarie | Metodologia d'indagine, questionario, campionamento complesso | Padova (corso da 9 CFU) | In parte CLAMSES (percorso SPI) e Analisi di mercato | Media |
-| Riproducibilità | Git, Quarto, gestione dei pacchetti | Warwick | Statistica computazionale (opzionale); progetto di FML | Media |
+| Riproducibilità | Git, Quarto, gestione dei pacchetti | Warwick | Laboratorio di informatica (base) e Statistica computazionale (avanzata), entrambi opzionali; progetto di FML | Media |
 | Etica e regole dei dati | Privacy, diritto dell'IA | Bergamo, Bocconi, LSE | Fondamenti di IA e DL o seminari | Media |
 | Inferenza bayesiana | *Prior*, *posterior*, intervalli di credibilità | Warwick e Bocconi (2° anno) | Cenni in Inferenza statistica | Bassa |
 
@@ -171,7 +170,7 @@ Da notare: non c'è un corso di analisi in più variabili, e la statistica del 1
 Tre tabelle, una per area. Legenda: ✓ trattato; *cenni* solo accennato; "a scelta" solo in un insegnamento opzionale; "3°" al 3° anno; "DS" solo nel percorso Data Science di SMLE; n.d. non risulta dai programmi pubblicati (per Bergamo il 3° anno non ha ancora programmi); **⚠︎** assente in SMLE ma presente altrove. Per SMLE il 2° e il 3° anno seguono i *syllabus* SSE 2026/27.
 
 ::: {.callout-note collapse="true" title="Matematica e probabilità"}
-**Algebra lineare** (SMLE, SGI, Padova: 6 CFU ciascuno; Bergamo: dentro *Analisi matematica 1 e algebra lineare*, 9 CFU, con richiami in Analisi 2)
+**Algebra lineare** (SMLE, SGI, Padova: 6 CFU ciascuno; Bergamo: dentro *Analisi matematica 1 e algebra lineare*, 9 CFU, con richiami in Analisi 2). In SMLE il programma cambia di anno in anno con il docente; la colonna segue il *syllabus* SMLE 2026/27, che cita prodotto scalare e proiezioni ortogonali negli obiettivi e nei contenuti sintetici ma non nel programma esteso.
 
 | Argomento | SMLE | SGI | Bergamo | Padova | Warwick | LSE | Bocconi |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -210,15 +209,15 @@ Tre tabelle, una per area. Legenda: ✓ trattato; *cenni* solo accennato; "a sce
 | Argomento | SMLE | SGI | Bergamo | Padova | Warwick | LSE | Bocconi |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Assiomi, probabilità condizionata, Bayes, indipendenza | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Calcolo combinatorio | — | ✓ | — | ✓ | ✓ | n.d. | ✓ |
+| Calcolo combinatorio | ✓ | ✓ | — | ✓ | ✓ | n.d. | ✓ |
 | Variabili casuali notevoli discrete e continue, momenti | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Vettori aleatori, indipendenza | ✓ | *cenni* | in Inferenza | ✓ | ✓ | ✓ | ✓ |
-| **Densità e valore atteso condizionati** | in *Modelli per l'apprendimento statistico* (2°) | — | in Inferenza | ✓ | ✓ | ✓ | n.d. |
-| **Trasformazioni di variabili e vettori aleatori** | **⚠︎** | ✓ | ✓ | ✓ | n.d. | ✓ | ✓ |
-| t, chi-quadrato, F come distribuzioni | in Inferenza | ✓ (chi-quadrato) | in Inferenza | ✓ | ✓ | ✓ | ✓ |
+| Vettori aleatori, indipendenza | ✓ (caso bidimensionale) | *cenni* | in Inferenza | ✓ | ✓ | ✓ | ✓ |
+| Densità e valore atteso condizionati | densità condizionate ✓ (caso bidimensionale); valore atteso condizionato — | — | in Inferenza | ✓ | ✓ | ✓ | n.d. |
+| **Trasformazioni di variabili e vettori aleatori** | **⚠︎** solo univariate, tramite la funzione di ripartizione; proprietà riproduttive | ✓ | ✓ | ✓ | n.d. | ✓ | ✓ |
+| t, chi-quadrato, F come distribuzioni | chi-quadrato; t e F in Inferenza | ✓ (chi-quadrato) | in Inferenza | ✓ | ✓ | ✓ | ✓ |
 | Disuguaglianze (Markov, Chebyshev), convergenze, LGN, TLC | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **Vettori gaussiani, TLC multidimensionale** | normale multivariata in *Modelli per l'apprendimento statistico* (2°); TLC multidimensionale — | — | — | ✓ | ✓ | n.d. | n.d. |
-| Funzione generatrice dei momenti | — | ✓ | — | — | ✓ | ✓ | ✓ |
+| **Vettori gaussiani, TLC multidimensionale** | normale bivariata; multivariata in *Modelli per l'apprendimento statistico* (2°); TLC multidimensionale — | — | — | ✓ | ✓ | n.d. | n.d. |
+| Funzione generatrice dei momenti | ✓ | ✓ | — | — | ✓ | ✓ | ✓ |
 
 : {.striped .hover .sm}
 :::
@@ -276,7 +275,7 @@ SMLE: Informatica (6) + Algoritmi e ottimizzazione (6) + Laboratorio (3) + Basi 
 | Variabili qualitative, interazioni, ANOVA e ANCOVA come modello lineare | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | n.d. |
 | Selezione delle variabili, AIC e BIC | ✓ | ✓ | ✓ (anche fuori campione) | ✓ | ✓ | ✓ | ✓ |
 | Eteroschedasticità, stimatore *sandwich*, minimi quadrati pesati, robustezza | ✓ (3°) | ✓ (3°) | ✓ | — | n.d. | n.d. | n.d. |
-| **Regressione logistica e di Poisson** | **⚠︎** solo al 3° anno | ✓ | ✓ | ✓ | 3°, a scelta | ✓ (introduzione ai GLM) | ✓ (logistica in ML) |
+| Regressione logistica e di Poisson | ✓ (3°) | ✓ | ✓ | ✓ | 3°, a scelta | ✓ (introduzione ai GLM) | ✓ (logistica in ML) |
 | Teoria dei GLM: famiglia esponenziale, IRLS, devianza | ✓ (3°) | *cenni* (3°) | n.d. | a scelta | a scelta | a scelta | — |
 | Quasi-verosimiglianza, sovradispersione | ✓ (3°) | — | n.d. | a scelta | a scelta | — | — |
 | Risposte multinomiali e ordinali, modelli log-lineari | — | ✓ (3°) | n.d. | a scelta | n.d. | n.d. | — |
@@ -293,7 +292,7 @@ SMLE: Informatica (6) + Algoritmi e ottimizzazione (6) + Laboratorio (3) + Basi 
 | Inferenza sulla normale multivariata (test sul vettore delle medie, regioni di confidenza) | — | — | — | ✓ | — | — | — |
 | Correlazioni canoniche | — | — | — | ✓ | — | — | — |
 | MDS, t-SNE, analisi delle corrispondenze | — | a scelta | — | a scelta | — | — | — |
-| Simulazione e Monte Carlo | **⚠︎** non nei *syllabus*: oggi fatto in modo informale nel modulo sui modelli (2°), dal 2027/28 previsto in Statistica computazionale | ✓ (3°) | ✓ | ✓ | *cenni* | a scelta | ✓ |
+| Simulazione e Monte Carlo | **⚠︎** solo integrazione Monte Carlo come applicazione della LGN (Calcolo delle probabilità); per il resto non nei *syllabus*: oggi fatto in modo informale nel modulo sui modelli (2°), dal 2027/28 previsto in Statistica computazionale | ✓ (3°) | ✓ | ✓ | *cenni* | a scelta | ✓ |
 | Bootstrap | **⚠︎** | ✓ (3°) | ✓ | ✓ | n.d. | n.d. | ✓ (1° anno) |
 | Stima di densità e lisciamento (nuclei, *spline*) | — | ✓ (3°) | ✓ | ✓ | — | — | — |
 | Misture, *clustering* basato su modelli | DS | — | ✓ | a scelta | — | *cenni* | — |
@@ -327,6 +326,8 @@ SMLE: Informatica (6) + Algoritmi e ottimizzazione (6) + Laboratorio (3) + Basi 
 ## Fonti
 
 ::: {.callout-note collapse="true" title="Documenti consultati"}
+- Algebra lineare: *syllabus* SMLE 2026/27 (il programma cambia di anno in anno con il docente).
+- Calcolo delle probabilità: *syllabus* SMLE 2026/27, programma dettagliato ed elenco di definizioni e dimostrazioni richieste all'esame; sinossi del corso scritta da uno studente (2020).
 - SMLE: programmazione didattica e copertura degli insegnamenti 2026/27; [Regolamento didattico 2026/27](https://elearning.unimib.it/pluginfile.php/2181058/mod_resource/content/0/Reg_Statistica%2C%20Machine%20learning%20ed%20economia_26-27.pdf); [piano di studi](https://elearning.unimib.it/course/view.php?id=70713).
 - e-learning Milano-Bicocca: [SMLE](https://elearning.unimib.it/course/index.php?categoryid=12801), [SSE](https://elearning.unimib.it/course/index.php?categoryid=2906), [SGI](https://elearning.unimib.it/course/index.php?categoryid=2912), [CLAMSES](https://elearning.unimib.it/course/index.php?categoryid=3323) (piani e *syllabus* 2026/27); [Regolamento SGI 2026/27](https://elearning.unimib.it/pluginfile.php/2136963/mod_resource/content/1/Reg_Statistica%20e%20gestione%20delle%20informazioni_26-27.pdf).
 - Bergamo: [pagina del corso](https://www.unibg.it/studiare/corsi/offertaformativa/data-analytics-economia-e-tecnologie-digitali) e [Course Catalogue](https://unibg.coursecatalogue.cineca.it/corsi/2026/1359) (coorti 2025 e 2026).
