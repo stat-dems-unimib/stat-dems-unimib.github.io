@@ -79,6 +79,10 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
+[[Bernardo Nipoti](https://bernardonipoti.github.io/)]{.ev-speaker} [PO]{.ev-aff} [Sharing where it matters: a short tour of dependent Dirichlet processes]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
 [[Andrea Gilardi](https://agila5.github.io/)]{.ev-speaker} [RTT]{.ev-aff} [Points, lines, polygons and other stories]{.ev-title}
 :::
 
