@@ -8,6 +8,8 @@ Struttura (fino a 25 interventi): blocchi da un'ora, ciascuno con al massimo cin
 
 Ordine del programma: mescolare il più possibile i temi, evitando interventi affini uno dopo l'altro (proposta di Giorgia Zaccaria), nel rispetto dei vincoli di orario in `note`. L'ordine attuale è provvisorio: va rifatto quando la lista è chiusa.
 
+Interventi BNP: al massimo una persona BNP per blocco, ove possibile. BNP: Bissiri, Beraha, Corradin, Nipoti, Giampino, Rigon, D'Angelo (Ascari no). Con 7 BNP e 5 blocchi, due blocchi ne hanno due: B4 con Beraha e Rigon (stili molto diversi), B1 con Bissiri e Giampino; nei blocchi doppi i due BNP non sono mai consecutivi.
+
 Vincoli di orario: tenere ogni persona ben lontana dai propri limiti, mai a ridosso. Chi è disponibile "fino a" un certo orario va messo molto prima; chi ha un impegno che inizia a una certa ora va messo con ampio margine prima di quell'ora.
 
 ## Proposte di intervento
@@ -32,8 +34,9 @@ Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è s
 | Bernardo Nipoti | PO | Sharing where it matters: a short tour of dependent Dirichlet processes | nessuna | B3 | proposta arrivata dopo la mail globale. In B3, unico blocco senza altri interventi bayesiani (Bissiri B1, Corradin B2, Rigon B4) |
 | Andrea D’Isidoro | Postdoc | From maps to meanings: spatial models for geographical and unconventional networks | nessuna | B5 | nessun vincolo segnalato; ultimo intervento |
 | Roberto Ascari | RTD-B | Flexible mixture models for bounded and compositional data | nessuna | B5 | fascia indifferente; penultimo intervento |
-| Mario Beraha | RTT | Learning what the data won’t show you | nessuna | B1 | preferenza non indicata; ultimo intervento di B1 |
+| Mario Beraha | RTT | Learning what the data won’t show you | nessuna | B4 | preferenza non indicata; primo di B4, nello stesso blocco di Rigon (stili molto diversi, scelta di Tommaso), separato da Ugolini |
 | Laura D'Angelo | RTT | Bayesian nonparametrics (with data!): modeling complexity with mixtures | pomeriggio | B5 | esame al mattino: prima di B5, alle 17.00; sessione diversa da Rigon per separare i contributi BNP |
+| Alice Giampino | Postdoc | Who belongs with whom? Bayesian clustering of microbes, words and minds | nessuna | B1 | nessun vincolo segnalato; ultima di B1, unico altro blocco con due BNP (con Bissiri), separata da lui da Maranzano |
 
 ## Partecipanti senza intervento
 

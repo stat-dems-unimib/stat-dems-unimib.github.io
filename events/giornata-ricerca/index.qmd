@@ -43,8 +43,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Mario Beraha](https://www.unimib.it/mario-beraha)]{.ev-speaker} [RTT]{.ev-aff} [Learning what the data won’t show you]{.ev-title}
-:::
+[[Alice Giampino](https://alicegiampino.github.io/)]{.ev-speaker} [Postdoc]{.ev-aff} [Who belongs with whom? Bayesian clustering of microbes, words and minds]{.ev-title}
 :::
 
 ::: {.ev-slot .ev-break}
@@ -103,6 +102,11 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 
 ::: {.ev-slot .ev-main}
 [15.45–16.45]{.ev-time}
+
+::: {.ev-talk .ev-short .ev-line}
+[[Mario Beraha](https://www.unimib.it/mario-beraha)]{.ev-speaker} [RTT]{.ev-aff} [Learning what the data won’t show you]{.ev-title}
+:::
+:::
 
 ::: {.ev-talk .ev-short .ev-line}
 [[Andrea Ugolini](https://en.unimib.it/andrea-ugolini)]{.ev-speaker} [PA]{.ev-aff} [Life in the tails: systemic risk and new transitions]{.ev-title}
