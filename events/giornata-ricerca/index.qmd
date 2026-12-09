@@ -43,7 +43,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Mario Beraha](https://www.unimib.it/mario-beraha)]{.ev-speaker} [RTD]{.ev-aff} [Learning what the data won’t show you]{.ev-title}
+[[Mario Beraha](https://www.unimib.it/mario-beraha)]{.ev-speaker} [RTT]{.ev-aff} [Learning what the data won’t show you]{.ev-title}
 :::
 :::
 

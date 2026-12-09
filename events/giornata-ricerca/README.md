@@ -32,7 +32,7 @@ Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è s
 | Bernardo Nipoti | PO | Sharing where it matters: a short tour of dependent Dirichlet processes | nessuna | B3 | proposta arrivata dopo la mail globale. In B3, unico blocco senza altri interventi bayesiani (Bissiri B1, Corradin B2, Rigon B4) |
 | Andrea D’Isidoro | Postdoc | From maps to meanings: spatial models for geographical and unconventional networks | nessuna | B5 | nessun vincolo segnalato; ultimo intervento |
 | Roberto Ascari | RTD-B | Flexible mixture models for bounded and compositional data | nessuna | B5 | fascia indifferente; penultimo intervento |
-| Mario Beraha | RTD | Learning what the data won’t show you | nessuna | B1 | preferenza non indicata; ultimo intervento di B1 |
+| Mario Beraha | RTT | Learning what the data won’t show you | nessuna | B1 | preferenza non indicata; ultimo intervento di B1 |
 
 ## Partecipanti senza intervento
 
