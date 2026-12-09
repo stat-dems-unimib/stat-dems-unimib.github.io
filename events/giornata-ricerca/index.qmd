@@ -35,7 +35,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Pier Giovanni Bissiri](https://en.unimib.it/pier-giovanni-bissiri)]{.ev-speaker} [PA]{.ev-aff} [Bayesian learning beyond exchangeability]{.ev-title}
+[[Federico Camerlenghi](https://www.unimib.it/federico-camerlenghi)]{.ev-speaker} [PO]{.ev-aff} [An overview of Bayesian nonparametric prediction]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
@@ -65,7 +65,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Federico Camerlenghi](https://www.unimib.it/federico-camerlenghi)]{.ev-speaker} [PO]{.ev-aff} [An overview of Bayesian nonparametric prediction]{.ev-title}
+[[Pier Giovanni Bissiri](https://en.unimib.it/pier-giovanni-bissiri)]{.ev-speaker} [PA]{.ev-aff} [Bayesian learning beyond exchangeability]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}

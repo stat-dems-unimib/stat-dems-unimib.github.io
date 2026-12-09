@@ -8,7 +8,7 @@ Struttura (fino a 25 interventi): blocchi da un'ora, ciascuno con al massimo cin
 
 Ordine del programma: mescolare il più possibile i temi, evitando interventi affini uno dopo l'altro (proposta di Giorgia Zaccaria), nel rispetto dei vincoli di orario in `note`. L'ordine attuale è provvisorio: va rifatto quando la lista è chiusa.
 
-Interventi BNP: al massimo una persona BNP per blocco, ove possibile. BNP: Bissiri, Beraha, Corradin, Nipoti, Giampino, Rigon, D'Angelo, Camerlenghi (Ascari no). Con 8 BNP e 5 blocchi, tre blocchi ne hanno due: B4 con Beraha e Rigon (stili molto diversi), B1 con Bissiri e Giampino, B2 con Corradin e Camerlenghi; nei blocchi doppi i due BNP non sono mai consecutivi.
+Interventi BNP: al massimo una persona BNP per blocco, ove possibile. BNP: Bissiri, Beraha, Corradin, Nipoti, Giampino, Rigon, D'Angelo, Camerlenghi (Ascari no). Con 8 BNP e 5 blocchi, tre blocchi ne hanno due: B4 con Beraha e Rigon (stili molto diversi), B1 con Camerlenghi e Giampino, B2 con Corradin e Bissiri; nei blocchi doppi i due BNP non sono mai consecutivi.
 
 Vincoli di orario: tenere ogni persona ben lontana dai propri limiti, mai a ridosso. Chi è disponibile "fino a" un certo orario va messo molto prima; chi ha un impegno che inizia a una certa ora va messo con ampio margine prima di quell'ora.
 
@@ -20,14 +20,14 @@ Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è s
 
 | nome | ruolo | titolo | preferenza | slot | note |
 |---|---|---|---|---|---|
-| Riccardo Corradin | RTD-B | Some developments in Bayesian methods | nessuna | B2 | lontano da Bissiri (tema affine) |
+| Riccardo Corradin | RTD-B | Some developments in Bayesian methods | nessuna | B2 | separato da Bissiri da Zaccaria (tema affine); stesso blocco su richiesta di Tommaso |
 | Antonio Candelieri | PA | The interplay between machine learning and optimization: a long and happy marriage (ahead) | pomeriggio | B2 | disponibile solo 11.30–15.30: ultimo di B2 (verso le 12.15), al mattino come richiesto, lontano dalle 15.30 |
 | Giorgia Zaccaria | RTT | Looking for Ariadne's thread in complex data: hierarchies, outliers and missing values in heterogeneous populations | nessuna | B2 | suggerisce di mescolare i temi; propone di ripetere l'evento ogni anno |
 | Andrea Gilardi | RTT | Points, lines, polygons and other stories | nessuna | B3 | |
 | Matteo Pelagatti | PO | Time series in motion: new methods for modeling, testing, and simulation to answer economic questions | mattina | B1 | lezione 13.30–15.30: B1, lontano dalla lezione |
 | Paolo Maranzano | RTT | Economy, society and territories: producing statistical evidence to understand change and guide decisions | mattina | B1 | lezione 13.30–15.30: B1, lontano dalla lezione |
 | Tommaso Rigon | PA | Bayesian nonparametrics: from ecology to other applications | pomeriggio | B4 | |
-| Pier Giovanni Bissiri | PA | Bayesian learning beyond exchangeability | mattina | B1 | lontano da Corradin (tema affine) |
+| Pier Giovanni Bissiri | PA | Bayesian learning beyond exchangeability | mattina | B2 | separato da Corradin da Zaccaria (tema affine), prima di Candelieri; scambiato con Camerlenghi su richiesta di Tommaso |
 | Caterina Liberati | PA | Digital footprints & firm performance: a research journey through data, models and open questions | nessuna | B3 | solo dopo le 11.00 (ritardi treni): B3, ben lontana dal limite |
 | Andrea Ugolini | PA | Life in the tails: systemic risk and new transitions | pomeriggio | B4 | lezione al mattino: pomeriggio inoltrato. Econometria, esterno alla sezione |
 | Elisa Ossola | PA | The latent factor structure of corporate bonds | nessuna | B3 | Econometria, esterna alla sezione. Primo di B3, lontana da Liberati e Ugolini (temi affini) |
@@ -36,8 +36,8 @@ Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è s
 | Roberto Ascari | RTD-B | Flexible mixture models for bounded and compositional data | nessuna | B5 | fascia indifferente; penultimo intervento |
 | Mario Beraha | RTT | Learning what the data won’t show you | nessuna | B4 | preferenza non indicata; primo di B4, nello stesso blocco di Rigon (stili molto diversi, scelta di Tommaso), separato da Ugolini |
 | Laura D'Angelo | RTT | Bayesian nonparametrics (with data!): modeling complexity with mixtures | pomeriggio | B5 | esame al mattino: prima di B5, alle 17.00; sessione diversa da Rigon per separare i contributi BNP |
-| Alice Giampino | Postdoc | Who belongs with whom? Bayesian clustering of microbes, words and minds | nessuna | B1 | nessun vincolo segnalato; ultima di B1, separata da Bissiri da Maranzano |
-| Federico Camerlenghi | PO | An overview of Bayesian nonparametric prediction | nessuna | B2 | nessun vincolo segnalato; separato da Corradin da Zaccaria, prima di Candelieri |
+| Alice Giampino | Postdoc | Who belongs with whom? Bayesian clustering of microbes, words and minds | nessuna | B1 | nessun vincolo segnalato; ultima di B1, separata da Camerlenghi da Maranzano |
+| Federico Camerlenghi | PO | An overview of Bayesian nonparametric prediction | nessuna | B1 | nessun vincolo segnalato; secondo di B1, separato da Giampino da Maranzano; scambiato con Bissiri su richiesta di Tommaso |
 
 ## Partecipanti senza intervento
 
