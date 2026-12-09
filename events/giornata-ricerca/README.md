@@ -29,6 +29,7 @@ Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è s
 | Caterina Liberati | PA | Digital footprints & firm performance: a research journey through data, models and open questions | nessuna | B3 | solo dopo le 11.00 (ritardi treni): B3, ben lontana dal limite |
 | Andrea Ugolini | PA | Life in the tails: systemic risk and new transitions | pomeriggio | B4 | lezione al mattino: pomeriggio inoltrato. Econometria, esterno alla sezione |
 | Elisa Ossola | PA | The latent factor structure of corporate bonds | nessuna | B3 | Econometria, esterna alla sezione. Primo di B3, lontana da Liberati e Ugolini (temi affini) |
+| Bernardo Nipoti | PO | Sharing where it matters: a short tour of dependent Dirichlet processes | nessuna | B3 | proposta arrivata dopo la mail globale. In B3, unico blocco senza altri interventi bayesiani (Bissiri B1, Corradin B2, Rigon B4) |
 | Andrea D’Isidoro | Incarico di ricerca | From maps to meanings: spatial models for geographical and unconventional networks | nessuna | B5 | nessun vincolo segnalato; ultimo intervento |
 
 ## Partecipanti senza intervento
