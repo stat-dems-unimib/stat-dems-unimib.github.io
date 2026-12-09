@@ -31,7 +31,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 [10.15–11.15]{.ev-time}
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Matteo Pelagatti](https://en.unimib.it/matteo-maria-pelagatti)]{.ev-speaker} [PO]{.ev-aff} [Time Series in Motion: New Methods for Modeling, Testing, and Simulation to Answer Economic Questions]{.ev-title}
+[[Matteo Pelagatti](https://en.unimib.it/matteo-maria-pelagatti)]{.ev-speaker} [PO]{.ev-aff} [Time series in motion: new methods for modeling, testing, and simulation to answer economic questions]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
@@ -39,7 +39,11 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Paolo Maranzano](https://www.paolomaranzano.net/)]{.ev-speaker} [RTT]{.ev-aff} [Economy, Society and Territories: producing statistical evidence to understand change and guide decisions]{.ev-title}
+[[Paolo Maranzano](https://www.paolomaranzano.net/)]{.ev-speaker} [RTT]{.ev-aff} [Economy, society and territories: producing statistical evidence to understand change and guide decisions]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Mario Beraha](https://www.unimib.it/mario-beraha)]{.ev-speaker} [RTD]{.ev-aff} [Learning what the data won’t show you]{.ev-title}
 :::
 :::
 
@@ -61,7 +65,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Antonio Candelieri](https://en.unimib.it/antonio-candelieri)]{.ev-speaker} [PA]{.ev-aff} [The interplay between Machine Learning and Optimization: a long and happy marriage (ahead)]{.ev-title}
+[[Antonio Candelieri](https://en.unimib.it/antonio-candelieri)]{.ev-speaker} [PA]{.ev-aff} [The interplay between machine learning and optimization: a long and happy marriage (ahead)]{.ev-title}
 :::
 :::
 
@@ -117,6 +121,10 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 
 ::: {.ev-slot .ev-main}
 [17.00–18.00]{.ev-time}
+
+::: {.ev-talk .ev-short .ev-line}
+[[Roberto Ascari](https://www.unimib.it/roberto-ascari)]{.ev-speaker} [RTD-B]{.ev-aff} [Flexible mixture models for bounded and compositional data]{.ev-title}
+:::
 
 ::: {.ev-talk .ev-short .ev-line}
 [[Andrea D’Isidoro](https://www.unimib.it/andrea-disidoro)]{.ev-speaker} [Postdoc]{.ev-aff} [From maps to meanings: spatial models for geographical and unconventional networks]{.ev-title}
