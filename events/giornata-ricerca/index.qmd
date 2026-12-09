@@ -119,7 +119,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 [17.00–18.00]{.ev-time}
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Andrea D’Isidoro](https://www.unimib.it/andrea-disidoro)]{.ev-speaker} [Incarico di ricerca]{.ev-aff} [From maps to meanings: spatial models for geographical and unconventional networks]{.ev-title}
+[[Andrea D’Isidoro](https://www.unimib.it/andrea-disidoro)]{.ev-speaker} [Postdoc]{.ev-aff} [From maps to meanings: spatial models for geographical and unconventional networks]{.ev-title}
 :::
 :::
 
