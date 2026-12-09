@@ -114,7 +114,9 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 ::: {.ev-slot .ev-main}
 [17.00–18.00]{.ev-time}
 
-[Relatori in arrivo]{.ev-tbd}
+::: {.ev-talk .ev-short .ev-line}
+[Andrea D’Isidoro]{.ev-speaker} [Incarico di ricerca]{.ev-aff} [From maps to meanings: spatial models for geographical and unconventional networks]{.ev-title}
+:::
 :::
 
 <!-- Un blocco per ogni intervento, al massimo cinque per blocco orario:
