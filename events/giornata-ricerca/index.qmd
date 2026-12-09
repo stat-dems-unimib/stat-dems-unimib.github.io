@@ -105,6 +105,10 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 [15.45–16.45]{.ev-time}
 
 ::: {.ev-talk .ev-short .ev-line}
+[[Laura D'Angelo](https://laura-dangelo.github.io/)]{.ev-speaker} [RTT]{.ev-aff} [Bayesian nonparametrics (with data!): modeling complexity with mixtures]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
 [[Andrea Ugolini](https://en.unimib.it/andrea-ugolini)]{.ev-speaker} [PA]{.ev-aff} [Life in the tails: systemic risk and new transitions]{.ev-title}
 :::
 

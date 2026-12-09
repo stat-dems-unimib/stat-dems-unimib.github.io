@@ -33,6 +33,7 @@ Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è s
 | Andrea D’Isidoro | Postdoc | From maps to meanings: spatial models for geographical and unconventional networks | nessuna | B5 | nessun vincolo segnalato; ultimo intervento |
 | Roberto Ascari | RTD-B | Flexible mixture models for bounded and compositional data | nessuna | B5 | fascia indifferente; penultimo intervento |
 | Mario Beraha | RTT | Learning what the data won’t show you | nessuna | B1 | preferenza non indicata; ultimo intervento di B1 |
+| Laura D'Angelo | RTT | Bayesian nonparametrics (with data!): modeling complexity with mixtures | pomeriggio | B4 | esame al mattino: prima di B4, alle 15.45; separata da Rigon da Ugolini (tema affine) |
 
 ## Partecipanti senza intervento
 
