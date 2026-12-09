@@ -45,6 +45,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 ::: {.ev-talk .ev-short .ev-line}
 [[Alice Giampino](https://alicegiampino.github.io/)]{.ev-speaker} [Postdoc]{.ev-aff} [Who belongs with whom? Bayesian clustering of microbes, words and minds]{.ev-title}
 :::
+:::
 
 ::: {.ev-slot .ev-break}
 [11.15–11.30]{.ev-time}
@@ -61,6 +62,10 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 
 ::: {.ev-talk .ev-short .ev-line}
 [[Giorgia Zaccaria](https://giorgiazaccaria.github.io/)]{.ev-speaker} [RTT]{.ev-aff} [Looking for Ariadne's thread in complex data: hierarchies, outliers and missing values in heterogeneous populations]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Federico Camerlenghi](https://www.unimib.it/federico-camerlenghi)]{.ev-speaker} [PO]{.ev-aff} [An overview of Bayesian nonparametric prediction]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
@@ -105,7 +110,6 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 
 ::: {.ev-talk .ev-short .ev-line}
 [[Mario Beraha](https://www.unimib.it/mario-beraha)]{.ev-speaker} [RTT]{.ev-aff} [Learning what the data won’t show you]{.ev-title}
-:::
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
