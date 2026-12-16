@@ -41,6 +41,10 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 ::: {.ev-talk .ev-short .ev-line}
 [[Paolo Maranzano](https://www.paolomaranzano.net/)]{.ev-speaker} [RTT]{.ev-aff} [Economy, Society and Territories: producing statistical evidence to understand change and guide decisions]{.ev-title}
 :::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Giulia Rizzi](https://en.unimib.it/giulia-rizzi)]{.ev-speaker} [RTD]{.ev-aff} [When Language Meets AI: Exploring Hate, Disagreement and Beyond]{.ev-title}
+:::
 :::
 
 ::: {.ev-slot .ev-break}
