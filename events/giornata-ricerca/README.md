@@ -38,7 +38,7 @@ Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è s
 | Laura D'Angelo | RTT | Bayesian nonparametrics (with data!): modeling complexity with mixtures | pomeriggio | B5 | esame al mattino: prima di B5, alle 17.00; sessione diversa da Rigon per separare i contributi BNP |
 | Alice Giampino | Postdoc | Who belongs with whom? Bayesian clustering of microbes, words and minds | nessuna | B1 | nessun vincolo segnalato; quarta di B1, separata da Camerlenghi da Maranzano |
 | Federico Camerlenghi | PO | An overview of Bayesian nonparametric prediction | nessuna | B1 | nessun vincolo segnalato; secondo di B1, separato da Giampino da Maranzano; scambiato con Bissiri su richiesta di Tommaso |
-| Giulia Rizzi | RTD | When Language Meets AI: Exploring Hate, Disagreement and Beyond | mattina | B1 | lezione nel pomeriggio: B1, con ampio margine prima della lezione. Ruolo generico RTD da https://www.dems.unimib.it/it/persone; sottotipo non verificato |
+| Giulia Rizzi | RTT | When Language Meets AI: Exploring Hate, Disagreement and Beyond | mattina | B1 | lezione nel pomeriggio: B1, con ampio margine prima della lezione. Ruolo RTT confermato da Tommaso |
 
 ## Partecipanti senza intervento
 
