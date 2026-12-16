@@ -31,15 +31,19 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 [10.15–11.15]{.ev-time}
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Matteo Pelagatti](https://en.unimib.it/matteo-maria-pelagatti)]{.ev-speaker} [PO]{.ev-aff} [Time Series in Motion: New Methods for Modeling, Testing, and Simulation to Answer Economic Questions]{.ev-title}
+[[Matteo Pelagatti](https://en.unimib.it/matteo-maria-pelagatti)]{.ev-speaker} [PO]{.ev-aff} [Time series in motion: new methods for modeling, testing, and simulation to answer economic questions]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Pier Giovanni Bissiri](https://en.unimib.it/pier-giovanni-bissiri)]{.ev-speaker} [PA]{.ev-aff} [Bayesian learning beyond exchangeability]{.ev-title}
+[[Federico Camerlenghi](https://www.unimib.it/federico-camerlenghi)]{.ev-speaker} [PO]{.ev-aff} [An overview of Bayesian nonparametric prediction]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Paolo Maranzano](https://www.paolomaranzano.net/)]{.ev-speaker} [RTT]{.ev-aff} [Economy, Society and Territories: producing statistical evidence to understand change and guide decisions]{.ev-title}
+[[Paolo Maranzano](https://www.paolomaranzano.net/)]{.ev-speaker} [RTT]{.ev-aff} [Economy, society and territories: producing statistical evidence to understand change and guide decisions]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Alice Giampino](https://alicegiampino.github.io/)]{.ev-speaker} [Postdoc]{.ev-aff} [Who belongs with whom? Bayesian clustering of microbes, words and minds]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
@@ -65,7 +69,11 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Antonio Candelieri](https://en.unimib.it/antonio-candelieri)]{.ev-speaker} [PA]{.ev-aff} [The interplay between Machine Learning and Optimization: a long and happy marriage (ahead)]{.ev-title}
+[[Pier Giovanni Bissiri](https://en.unimib.it/pier-giovanni-bissiri)]{.ev-speaker} [PA]{.ev-aff} [Bayesian learning beyond exchangeability]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Antonio Candelieri](https://en.unimib.it/antonio-candelieri)]{.ev-speaker} [PA]{.ev-aff} [The interplay between machine learning and optimization: a long and happy marriage (ahead)]{.ev-title}
 :::
 :::
 
@@ -105,6 +113,10 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 [15.45–16.45]{.ev-time}
 
 ::: {.ev-talk .ev-short .ev-line}
+[[Mario Beraha](https://www.unimib.it/mario-beraha)]{.ev-speaker} [RTT]{.ev-aff} [Learning what the data won’t show you]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
 [[Andrea Ugolini](https://en.unimib.it/andrea-ugolini)]{.ev-speaker} [PA]{.ev-aff} [Life in the tails: systemic risk and new transitions]{.ev-title}
 :::
 
@@ -122,7 +134,17 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 ::: {.ev-slot .ev-main}
 [17.00–18.00]{.ev-time}
 
-[Relatori in arrivo]{.ev-tbd}
+::: {.ev-talk .ev-short .ev-line}
+[[Laura D'Angelo](https://laura-dangelo.github.io/)]{.ev-speaker} [RTT]{.ev-aff} [Bayesian nonparametrics (with data!): modeling complexity with mixtures]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Roberto Ascari](https://www.unimib.it/roberto-ascari)]{.ev-speaker} [RTD-B]{.ev-aff} [Flexible mixture models for bounded and compositional data]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Andrea D’Isidoro](https://www.unimib.it/andrea-disidoro)]{.ev-speaker} [Postdoc]{.ev-aff} [From maps to meanings: spatial models for geographical and unconventional networks]{.ev-title}
+:::
 :::
 
 <!-- Un blocco per ogni intervento, al massimo cinque per blocco orario:
