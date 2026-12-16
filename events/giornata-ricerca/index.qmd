@@ -123,6 +123,10 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 ::: {.ev-talk .ev-short .ev-line}
 [[Tommaso Rigon](https://tommasorigon.github.io)]{.ev-speaker} [PA]{.ev-aff} [Bayesian nonparametrics: from ecology to other applications]{.ev-title}
 :::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Gianna Monti](https://giannamonti.github.io/)]{.ev-speaker} [PA]{.ev-aff} [The logratio t for compositional data: robustness gains and estimation costs]{.ev-title}
+:::
 :::
 
 ::: {.ev-slot .ev-break}

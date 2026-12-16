@@ -14,7 +14,7 @@ Vincoli di orario: tenere ogni persona ben lontana dai propri limiti, mai a rido
 
 ## Proposte di intervento
 
-Titoli e slide in inglese. I titoli di Maranzano, Liberati, Gilardi e Ugolini, arrivati in italiano, sono stati tradotti da noi: se i relatori mandano una versione propria, sostituirla.
+Titoli e slide in inglese. I titoli di Maranzano, Liberati, Gilardi, Ugolini e Monti, arrivati in italiano, sono stati tradotti da noi: se i relatori mandano una versione propria, sostituirla.
 
 Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è stato messo nel programma di `index.qmd` (B1–B5).
 
@@ -39,6 +39,7 @@ Preferenza: `mattina`, `pomeriggio` oppure `nessuna`. Slot: sessione in cui è s
 | Alice Giampino | Postdoc | Who belongs with whom? Bayesian clustering of microbes, words and minds | nessuna | B1 | nessun vincolo segnalato; quarta di B1, separata da Camerlenghi da Maranzano |
 | Federico Camerlenghi | PO | An overview of Bayesian nonparametric prediction | nessuna | B1 | nessun vincolo segnalato; secondo di B1, separato da Giampino da Maranzano; scambiato con Bissiri su richiesta di Tommaso |
 | Giulia Rizzi | RTT | When Language Meets AI: Exploring Hate, Disagreement and Beyond | mattina | B1 | lezione nel pomeriggio: B1, con ampio margine prima della lezione. Ruolo RTT confermato da Tommaso |
+| Gianna Monti | PA | The logratio t for compositional data: robustness gains and estimation costs | pomeriggio | B4 | preferisce il pomeriggio ma è flessibile; ultima di B4, separata da Ascari (dati composizionali). Titolo originale: La logratio t per dati composizionali: cosa si guadagna in robustezza, cosa si paga in stima |
 
 ## Partecipanti senza intervento
 
