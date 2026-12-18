@@ -43,10 +43,6 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Alice Giampino](https://alicegiampino.github.io/)]{.ev-speaker} [Postdoc]{.ev-aff} [Who belongs with whom? Bayesian clustering of microbes, words and minds]{.ev-title}
-:::
-
-::: {.ev-talk .ev-short .ev-line}
 [[Giulia Rizzi](https://en.unimib.it/giulia-rizzi)]{.ev-speaker} [RTT]{.ev-aff} [When Language Meets AI: Exploring Hate, Disagreement and Beyond]{.ev-title}
 :::
 :::
@@ -144,6 +140,10 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 
 ::: {.ev-talk .ev-short .ev-line}
 [[Roberto Ascari](https://www.unimib.it/roberto-ascari)]{.ev-speaker} [RTD-B]{.ev-aff} [Flexible mixture models for bounded and compositional data]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Alice Giampino](https://alicegiampino.github.io/)]{.ev-speaker} [Postdoc]{.ev-aff} [Who belongs with whom? Bayesian clustering of microbes, words and minds]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
