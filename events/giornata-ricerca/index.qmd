@@ -83,15 +83,15 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 [14.30–15.30]{.ev-time}
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Elisa Ossola](https://en.unimib.it/elisa-ossola)]{.ev-speaker} [PA]{.ev-aff} [The latent factor structure of corporate bonds]{.ev-title}
-:::
-
-::: {.ev-talk .ev-short .ev-line}
-[[Bernardo Nipoti](https://bernardonipoti.github.io/)]{.ev-speaker} [PO]{.ev-aff} [Sharing where it matters: a short tour of dependent Dirichlet processes]{.ev-title}
+[[Roberto Ascari](https://www.unimib.it/roberto-ascari)]{.ev-speaker} [RTD-B]{.ev-aff} [Flexible mixture models for bounded and compositional data]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
 [[Andrea Gilardi](https://agila5.github.io/)]{.ev-speaker} [RTT]{.ev-aff} [Points, lines, polygons and other stories]{.ev-title}
+:::
+
+::: {.ev-talk .ev-short .ev-line}
+[[Bernardo Nipoti](https://bernardonipoti.github.io/)]{.ev-speaker} [PO]{.ev-aff} [Sharing where it matters: a short tour of dependent Dirichlet processes]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
@@ -139,7 +139,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Roberto Ascari](https://www.unimib.it/roberto-ascari)]{.ev-speaker} [RTD-B]{.ev-aff} [Flexible mixture models for bounded and compositional data]{.ev-title}
+[[Elisa Ossola](https://en.unimib.it/elisa-ossola)]{.ev-speaker} [PA]{.ev-aff} [The latent factor structure of corporate bonds]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
