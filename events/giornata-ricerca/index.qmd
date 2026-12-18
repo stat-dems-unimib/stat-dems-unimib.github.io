@@ -61,7 +61,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Giorgia Zaccaria](https://giorgiazaccaria.github.io/)]{.ev-speaker} [RTT]{.ev-aff} [Looking for Ariadne's thread in complex data: hierarchies, outliers and missing values in heterogeneous populations]{.ev-title}
+[[Andrea D’Isidoro](https://www.unimib.it/andrea-disidoro)]{.ev-speaker} [Postdoc]{.ev-aff} [From maps to meanings: spatial models for geographical and unconventional networks]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
@@ -91,7 +91,7 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Bernardo Nipoti](https://bernardonipoti.github.io/)]{.ev-speaker} [PO]{.ev-aff} [Sharing where it matters: a short tour of dependent Dirichlet processes]{.ev-title}
+[[Alice Giampino](https://alicegiampino.github.io/)]{.ev-speaker} [Postdoc]{.ev-aff} [Who belongs with whom? Bayesian clustering of microbes, words and minds]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
@@ -143,11 +143,11 @@ Gli interventi sono organizzati in blocchi da un'ora, ciascuno con un massimo di
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Alice Giampino](https://alicegiampino.github.io/)]{.ev-speaker} [Postdoc]{.ev-aff} [Who belongs with whom? Bayesian clustering of microbes, words and minds]{.ev-title}
+[[Bernardo Nipoti](https://bernardonipoti.github.io/)]{.ev-speaker} [PO]{.ev-aff} [Sharing where it matters: a short tour of dependent Dirichlet processes]{.ev-title}
 :::
 
 ::: {.ev-talk .ev-short .ev-line}
-[[Andrea D’Isidoro](https://www.unimib.it/andrea-disidoro)]{.ev-speaker} [Postdoc]{.ev-aff} [From maps to meanings: spatial models for geographical and unconventional networks]{.ev-title}
+[[Giorgia Zaccaria](https://giorgiazaccaria.github.io/)]{.ev-speaker} [RTT]{.ev-aff} [Looking for Ariadne's thread in complex data: hierarchies, outliers and missing values in heterogeneous populations]{.ev-title}
 :::
 :::
 
